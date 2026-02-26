@@ -1,0 +1,92 @@
+{
+  "e68797fa48a3": {
+    "id": "e68797fa48a3",
+    "filename": "bajaj_global_health_care.pdf",
+    "display_name": "bajaj global health care",
+    "company": "Bajaj",
+    "size": 1399614,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/bajaj_global_health_care.pdf",
+    "uploaded_at": null
+  },
+  "d331d38e837c": {
+    "id": "d331d38e837c",
+    "filename": "cholamandalam_group_domestic_travel_insurance.pdf",
+    "display_name": "cholamandalam group domestic travel insurance",
+    "company": "Cholamandalam",
+    "size": 2457035,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/cholamandalam_group_domestic_travel_insurance.pdf",
+    "uploaded_at": null
+  },
+  "bc47d4aa9ddd": {
+    "id": "bc47d4aa9ddd",
+    "filename": "edelweiss_well_baby_well_mother.pdf",
+    "display_name": "edelweiss well baby well mother",
+    "company": "Edelweiss",
+    "size": 117945,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/edelweiss_well_baby_well_mother.pdf",
+    "uploaded_at": null
+  },
+  "4078199ee702": {
+    "id": "4078199ee702",
+    "filename": "hdfc_ergo.pdf",
+    "display_name": "hdfc ergo",
+    "company": "Hdfc",
+    "size": 1329008,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/hdfc_ergo.pdf",
+    "uploaded_at": null
+  },
+  "999e7e34adb0": {
+    "id": "999e7e34adb0",
+    "filename": "icic_golden_shield.pdf",
+    "display_name": "icic golden shield",
+    "company": "Icic",
+    "size": 392151,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/icic_golden_shield.pdf",
+    "uploaded_at": null
+  },
+  "24b0b19b17cb": {
+    "id": "24b0b19b17cb",
+    "filename": "metadata.json",
+    "display_name": "metadata",
+    "company": "Metadata",
+    "size": 3223,
+    "source": "dataset",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/dataset/metadata.json",
+    "uploaded_at": null
+  },
+  "7058dab717e9": {
+    "id": "7058dab717e9",
+    "filename": "bajaj_Mee_Kosam-Andhra_Pradesh_Telangana_20251126_184502_68c89087.pdf",
+    "display_name": "bajaj Mee Kosam Andhra Pradesh Telangana 20251126 184502 68c89087",
+    "company": "Bajaj",
+    "size": 747813,
+    "source": "upload",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/uploads/bajaj_Mee_Kosam-Andhra_Pradesh_Telangana_20251126_184502_68c89087.pdf",
+    "uploaded_at": "2025-11-26T19:45:32.542586"
+  },
+  "0351b6a4d260": {
+    "id": "0351b6a4d260",
+    "filename": "icic_lombard_20251126_183521_ea88a72b.pdf",
+    "display_name": "icic lombard 20251126 183521 ea88a72b",
+    "company": "Icic",
+    "size": 720447,
+    "source": "upload",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/uploads/icic_lombard_20251126_183521_ea88a72b.pdf",
+    "uploaded_at": "2025-11-26T19:45:32.542586"
+  },
+  "103a18364328": {
+    "id": "103a18364328",
+    "filename": "bajaj_Nimagagi-Karnataka_20251128_155829.pdf",
+    "display_name": "bajaj Nimagagi Karnataka 20251128 155829",
+    "company": "Bajaj",
+    "size": 735229,
+    "source": "upload",
+    "path": "C:/Users/Bhavikesh/OneDrive/Desktop/Sem_3/project_2.0/uploads/bajaj_Nimagagi-Karnataka_20251128_155829.pdf",
+    "uploaded_at": "2025-11-28T15:58:29.267390"
+  }
+}
